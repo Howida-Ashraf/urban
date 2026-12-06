@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Urban Wear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Urban Wear home"><svg viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 15v-2.5c0-2 5-3 5-7.5a5 5 0 0 0-10 0"/><path d="M32 15 4 31a3 3 0 0 0 1.5 5.5h53A3 3 0 0 0 60 31Z"/></svg><span>URBAN WEAR</span></a>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="actions">
+      <button aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <a class="cart" href="products.html" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i><span id="cart-count">0</span></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="page-head container">
+    <h1>Shop</h1>
+    <p>Casual pieces for him and her</p>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="grid all" id="products-grid"></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand" id="about">
+      <a class="logo" href="index.html"><svg viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 15v-2.5c0-2 5-3 5-7.5a5 5 0 0 0-10 0"/><path d="M32 15 4 31a3 3 0 0 0 1.5 5.5h53A3 3 0 0 0 60 31Z"/></svg><span>URBAN WEAR</span></a>
+      <small>YOUR STYLE YOUR IDENTITY</small>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul><li><a href="index.html">Home</a></li><li><a href="products.html">Shop</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+    </div>
+    <div>
+      <h4>Follow Us</h4>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <div id="contact">
+      <h4>Subscribe to our newsletter</h4>
+      <p>Get the latest updates and offers</p>
+      <form class="newsletter" id="newsletter-form">
+        <input type="email" placeholder="Your email address" aria-label="Email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="form-msg" id="form-msg" role="status"></p>
+    </div>
+  </div>
+  <p class="copyright">&copy; <span id="year">2026</span> Urban Wear. All rights reserved.</p>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
